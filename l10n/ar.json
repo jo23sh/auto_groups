@@ -2,6 +2,7 @@
     "Group \"%1$s\" is used in the Auto Groups App and cannot be deleted." : "المجموعة \"%1$s\" مستخدمة في تطبيق \"المجموعات التلقائية\" Auto Groups و لا يمكن حذفها",
     "Auto Groups" : "مجموعات تلقائية",
     "Automatically add all users to these groups." : "إضافة كل المستخدمين تلقائيّاً إلى تلك المجموعات.",
+    "Override Groups" : "تجاوز المجموعات",
     "Users which are member of at least one of these groups are removed from the auto groups. This is also the case if the user is added to one of these groups after creation, i.e., membership in the override groups is checked after each group modification." : "المستخدمون الأعضاء في مجموعة واحدة على الأقل من تلك المجموعات سيتم إلغاؤهم من المجموعات التلقائية. و هذا ينطبق في حالة إضافة المستخدم لواحدة من تلك المجموعات بعد الإنشاء. بمعنى أنه تتم مراجعة العضوية في المجموعات المستثناة بعد كل تعديل في المجموعة.",
     "Set Auto Group membership on user creation." : "تعيين عضويته في المجموعات الآلية عند إنشاء المستخدم",
     "If checked, Auto Group membership will be enforced on user creation." : "إذا كانت مُفعّلة، عضوية المجموعات الآلية سيتم فرضها عند إنشاء المستخدم.",
