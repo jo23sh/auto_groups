@@ -7,7 +7,7 @@ OC.L10N.register(
     "Override Groups" : "Undantagsgrupper",
     "Users which are member of at least one of these groups are removed from the auto groups. This is also the case if the user is added to one of these groups after creation, i.e., membership in the override groups is checked after each group modification." : "Användare som tillhör minst en av dessa grupper tas bort från de automatiska grupperna. Det gäller även om användaren läggs till i en undantagsgrupp efter att kontot har skapats. Gruppmedlemskapet kontrolleras efter varje ändring av grupper.",
     "Set Auto Group membership on user creation." : "Ange medlemskap i automatiska grupper när användare skapas.",
-    "If checked, Auto Group membership will be enforced on user creation." : "När detta är markerat tillämpas medlemskapet i automatiska grupper när användare skapas.",
+    "If checked, Auto Group membership will be enforced on user creation." : "När detta är markerat säkerställs medlemskapet i automatiska grupper när användare skapas.",
     "Check Auto Group membership on modification of a user's groups." : "Kontrollera medlemskapet i automatiska grupper när en användares grupper ändras.",
     "If checked, Auto Group membership will be re-enforced for a user account every time it is added to or removed from a group." : "När detta är markerat säkerställs medlemskapet i automatiska grupper på nytt varje gång användarkontot läggs till i eller tas bort från en grupp.",
     "Check for correct Auto Group membership on every login." : "Kontrollera medlemskapet i automatiska grupper vid varje inloggning.",
